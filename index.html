@@ -228,7 +228,7 @@
                   <div class="term-row" style="--i: 3"><dt>viz</dt><dd>Matplotlib, Seaborn, Streamlit, Power BI, Tableau</dd></div>
                   <div class="term-row" style="--i: 4"><dt>data</dt><dd>Spark, PySpark, Hadoop HDFS, Hive, Impala, PostgreSQL, Oracle, SQLAlchemy</dd></div>
                   <div class="term-row" style="--i: 5"><dt>mlops</dt><dd>Docker, Kubernetes, AWS (EC2, RDS, CloudWatch), FastAPI, Pydantic, PyTest, Datadog</dd></div>
-                  <div class="term-row" style="--i: 6"><dt>workflow</dt><dd>Git, GitLab, Agile Scrum</dd></div>
+                  <div class="term-row" style="--i: 6"><dt>workflow</dt><dd>Git, GitLab, GitHub Actions, Agile Scrum</dd></div>
                   <div class="term-row" style="--i: 7"><dt>certs</dt><dd>Machine Learning (Stanford), Data Structures and Algorithms (Codecademy)</dd></div>
                 </dl>
                 <p class="term-line" style="--i: 8"><span class="prompt">$</span> <span class="term-cursor">_</span></p>
@@ -245,13 +245,25 @@
         <h2>Things I've <em>built.</em></h2>
         <div class="projects">
           <article class="project featured">
-            <p class="project-meta">In progress · Recommender systems · NLP</p>
+            <p class="project-meta">Recommender systems · NLP</p>
             <h3>Travel recommender</h3>
-            <p>A content-based city recommender built from Wikivoyage text for about 1,600 cities, using sentence-transformer embeddings to measure how similar destinations are and zero-shot classification to tag each city with activity and budget labels. Next: collaborative filtering on real trip sequences.</p>
+            <p>A city recommender for the 1,000 most-read destinations on Wikivoyage, built from travel-guide text with no labelled data: zero-shot classification tags what each city is good for, and sentence-transformer embeddings find cities that feel alike. An eight-question quiz matches you with ten cities, which you refine by liking or disliking them, all scored live in your browser.</p>
             <ul class="chips">
-              <li>Sentence-transformers</li><li>Zero-shot</li><li>Recommender systems</li>
+              <li>Zero-shot NLI</li><li>Sentence-transformers</li><li>Recommender systems</li><li>JavaScript</li>
             </ul>
-            <a href="https://github.com/joanaritalopes/travel-recommender" target="_blank" rel="noopener" class="project-link">View on GitHub →</a>
+            <div class="project-actions">
+              <span class="quiz-soon">Quiz coming soon</span>
+              <a href="https://joanaritalopes.github.io/travel-recommender/" class="quiz-launch" aria-controls="quiz-panel" hidden>Try the quiz</a>
+              <a href="https://github.com/joanaritalopes/travel-recommender" target="_blank" rel="noopener" class="project-link">View on GitHub →</a>
+            </div>
+            <div class="window window-light quiz-panel" id="quiz-panel" hidden>
+              <div class="window-bar">
+                <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+                <span class="window-title">travel-quiz</span>
+                <button type="button" class="quiz-close">Close</button>
+              </div>
+              <div class="quiz-frame"></div>
+            </div>
           </article>
           <article class="project featured">
             <p class="project-meta">Hackathon · Hack4Her x Booking.com</p>
